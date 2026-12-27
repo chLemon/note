@@ -180,7 +180,11 @@
 
 ```json
 {
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java"
+    },
     "[markdown]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
         "editor.quickSuggestions": {
             "comments": "on",
             "other": "on",
@@ -191,25 +195,50 @@
     "[python]": {
         "editor.defaultFormatter": "ms-python.black-formatter"
     },
+    "[toml]": {
+        "editor.defaultFormatter": "tamasfe.even-better-toml"
+    },
+    "claudeCode.preferredLocation": "panel",
     "code-runner.clearPreviousOutput": true,
     "code-runner.runInTerminal": true,
+    "codingcopilot.enableCompletionLanguage": {
+        "markdown": false,
+        "scminput": false
+    },
     "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.detectIndentation": false,
     "editor.formatOnPaste": true,
     "editor.minimap.showSlider": "always",
     "editor.renderWhitespace": "all",
     "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?，。、（）：？”“！",
     "editor.wordWrap": "on",
+    "explorer.fileNesting.patterns": {
+        "*.db": "${capture}.${extname}-*",
+        "*.db3": "${capture}.${extname}-*",
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.s3db": "${capture}.${extname}-*",
+        "*.sdb": "${capture}.${extname}-*",
+        "*.sqlite": "${capture}.${extname}-*",
+        "*.sqlite3": "${capture}.${extname}-*",
+        "*.ts": "${capture}.js",
+        "*.tsx": "${capture}.ts",
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+        "tsconfig.json": "tsconfig.*.json"
+    },
     "files.trimTrailingWhitespace": true,
     "git.autofetch": true,
     "git.confirmSync": false,
     "git.enableSmartCommit": true,
     "github.copilot.enable": {
-        "*": true,
+        "*": false,
         "markdown": false,
         "plaintext": false,
-        "python": true,
+        "python": false,
         "scminput": false
     },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "gitlens.views.branches.branches.layout": "list",
     "json.maxItemsComputed": 10000000,
     "jupyter.askForKernelRestart": false,
     "markdown-preview-github-styles.colorTheme": "light",
@@ -222,17 +251,28 @@
     "markdown.updateLinksOnFileMove.enabled": "always",
     "markdown.validate.enabled": true,
     "markdownlint.config": {
+        "MD007": false,
+        "MD013": false,
         "MD033": false,
         "MD036": false
     },
     "marquee.configuration.name": "chen",
     "marquee.configuration.workspaceLaunch": false,
     "marquee.widgets.github.since": "Weekly",
+    "marquee.widgets.projects.workspaceSortOrder": "visits",
     "marquee.widgets.todo.showArchived": false,
     "marquee.widgets.weather.city": "Beijing",
     "marquee.widgets.weather.scale": "Celsius",
     "notebook.defaultFormatter": "esbenp.prettier-vscode",
+    "notebook.lineNumbers": "on",
     "prettier.tabWidth": 4,
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.indexing": true,
+    "python.analysis.logLevel": "Trace",
+    "python.analysis.typeCheckingMode": "basic",
+    "python.createEnvironment.trigger": "off",
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "todo-tree.ripgrep.ripgrep": "C:\\Users\\55012\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BurntSushi.ripgrep.MSVC_Microsoft.Winget.Source_8wekyb3d8bbwe\\ripgrep-15.2.0-x86_64-pc-windows-msvc\\rg.exe",
     "window.openFilesInNewWindow": "on",
     "window.openFoldersInNewWindow": "on",
     "window.zoomLevel": 1,

@@ -54,7 +54,7 @@ New-Item -Path $PROFILE -Type File -Force
 
 ### 1.9. 设置主题、快捷命令和代码补全
 
-#### 主题的下载
+#### 1.9.1. 主题的下载
 
 ```
  所有官方主题都在 GitHub
@@ -71,7 +71,7 @@ New-Item -Path $PROFILE -Type File -Force
   profile 里可以引用本地路径。
 ```
 
-#### 设置
+#### 1.9.2. 设置
 
 ```shell
 code $profile
@@ -80,8 +80,11 @@ code $profile
 编写
 
 ```shell
+# 避免在 vscode 里和 vscode 的设置冲突
+if ($env:TERM_PROGRAM -ne "vscode") {
 ## 打开直接切换到这个目录下
-set-location "D:\chen"
+    Set-Location "D:\chen"
+}
 
 # 在 ~/itemr2.omp.json 加载主题，要下载好这个文件
 oh-my-posh init pwsh --config ~/iterm2.omp.json | Invoke-Expression
@@ -284,6 +287,14 @@ function cdjo {
 ```shell
 ## 打开直接切换到这个目录下
 set-location "D:\chen"
+```
+
+为了避免和 VsCode 默认打开当前项目路径的设置冲突，可以加上：
+
+```shell
+if ($env:TERM_PROGRAM -ne "vscode") {
+    Set-Location "D:\chen"
+}
 ```
 
 ## 7. 快速打开

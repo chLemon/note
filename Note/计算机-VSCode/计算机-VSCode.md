@@ -39,7 +39,7 @@
     "json.maxItemsComputed": 10000000,
     "markdown-preview-github-styles.colorTheme": "light",
     "markdown.copyFiles.destination": {
-        "/**/*": "images/"
+        "**/*": "images/"
     },
     "markdown.extension.completion.enabled": true,
     "markdown.extension.list.indentationSize": "inherit",
@@ -243,7 +243,7 @@
     "jupyter.askForKernelRestart": false,
     "markdown-preview-github-styles.colorTheme": "light",
     "markdown.copyFiles.destination": {
-        "/**/*": "images/"
+        "**/*": "images/"
     },
     "markdown.extension.list.indentationSize": "inherit",
     "markdown.extension.print.absoluteImgPath": false,
